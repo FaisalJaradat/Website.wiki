@@ -1,0 +1,3 @@
+Sprint Retrospective
+
+Early on in the process of building the website we were much more relaxed than later on in the process due to the time pressure later on. In the early stages we finished many small details such as the login page and register page while also making improvements on the back end. Later on the home page for the website was completed and css was added to make it aesthetically pleasing. The register and login page were also improved with using css. The function search was later added to the website fulfilling most of our goals except likes. In the last days pressed for time likes was an ideal addition to our website but didn't work in the end.
