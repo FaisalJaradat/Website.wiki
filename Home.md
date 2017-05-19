@@ -1,0 +1,3 @@
+Welcome to the Website wiki!
+
+Rhine is a social media website where you can tweet, comment and interact with your friends. Rhine also allows you to search for hashtags or comments and provides a list of the hashtags and comments with the key word. Rhine is equipped with a login page, register page, home page and a help page. The login page asks for your username and password if you already have an account and if not click the Register button which will redirect you to the register page. The register page allows you to make an account and then redirect to the login page where you can login. This will bring you to your home page of Rhine. The help page is located on the blue bar above.
