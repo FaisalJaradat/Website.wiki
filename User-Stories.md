@@ -6,4 +6,4 @@ User 2: As a teenager, I would like to be able to post, so that my friends can s
 User 3: As a adult and socially active person, I would like a simplistic search bar that searches all post, users, and Hashtags
 
 
-User 4: As a teenagerI would like Hashtags, so I can search for post by Hashtag
+User 4: As a teenager I would like Hashtags, so I can search for post by Hashtag
